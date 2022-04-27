@@ -1,4 +1,3 @@
-# Creating Triggers for the Geocoder
 
 The following are the steps that can be taken to automatically **geocode** an address in a table on each `INSERT` and/or `UPDATE` action.
 
