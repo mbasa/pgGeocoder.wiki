@@ -81,8 +81,8 @@ select id,address from trigtable;
 Display the Geocoder Data:
 
 ```sql
-select (a).gc.code,(a).gc.todofuken,(a).gc.shikuchoson,
-  (a).gc.ooaza,(a).gc.chiban,(a).gc.x,(a).gc.y from trigtable a;
+select (gc).code,(gc).todofuken,(gc).shikuchoson,
+  (gc).ooaza,(gc).chiban,(gc).x,(gc).y from trigtable;
 ```
 
 ```
@@ -122,8 +122,8 @@ select id,address from trigtable;
 Display the Geocoder Data:
 
 ```sql
-select (a).gc.code,(a).gc.todofuken,(a).gc.shikuchoson,
-  (a).gc.ooaza,(a).gc.chiban,(a).gc.x,(a).gc.y from trigtable a;
+select (gc).code,(gc).todofuken,(gc).shikuchoson,
+  (gc).ooaza,(gc).chiban,(gc).x,(gc).y from trigtable;
 ```
 
 ```
