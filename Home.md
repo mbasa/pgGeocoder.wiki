@@ -3,3 +3,5 @@
 * [Bulk Address Geocoding](/mbasa/pgGeocoder/wiki/bulk_geocoding)
 
 * [Creating Triggers For the Geocoder](/mbasa/pgGeocoder/wiki/Creating-Triggers-for-the-Geocoder)
+
+* [pgGeocoder FOSS4G Presentation](/mbasa/pgGeocoder/wiki/pgGeocoder-FOSS4G-Presentation)
