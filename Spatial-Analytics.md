@@ -112,6 +112,18 @@ The table data can then be **Copied** and **Pasted** once more into GeoFuse, and
 <img width="1175" alt="Screenshot 2024-01-29 at 16 33 05" src="https://github.com/mbasa/pgGeocoder/assets/462884/df71b68e-1d4c-4bea-8882-cd088c763ce4">
 
 
+### GeoFuse Added Functionalities
+
+Aside from creating Thematic Maps from passed data sets, GeoFuse can also create a Pie Chart to display the data spread count of the thematic numeric categories: 
+
+
+<img width="1175" alt="Screenshot 2024-01-29 at 16 54 25" src="https://github.com/mbasa/pgGeocoder/assets/462884/459992b6-e797-40df-9257-9eda24dcc06c">
+
+
+Also, it is also possible to edit the category numeric ranges as well as its colors. 
+
+
+<img width="1175" alt="Screenshot 2024-01-29 at 16 55 10" src="https://github.com/mbasa/pgGeocoder/assets/462884/ce30c1ee-a964-4ea8-b8d3-655797a8fae8">
 
 
 
