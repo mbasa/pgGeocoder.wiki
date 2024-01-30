@@ -29,5 +29,31 @@ ALTER TABLE tokyo_demo ADD COLUMN gc geores;
 UPDATE tokyo_demo SET gc = geocoder( address );
 ```
   
+**Note:** The demo table contains 40,578 records, and it took `61 seconds` for pgGeocoder to geocode the addresses with a MacBook Pro M1 machine. 
 
+### GeoFuse
+
+After geocoding the addresses with pgGeocoder, the table now contains both the `normalized` information of the address and, most importantly, the geographic longitude and latitude data. With this, it is now possible to use `GeoFuse` to view the data in a thematic map.
+
+GeoFuse is able to draw points if the table passed to it contains **lon and lat** fields that will hold the coordinates of the record. So for this, the geocoder resulting coordinates stored in the `gc` column will be used  with the SQL statement below: 
+
+```sql
+select address,
+last_sales::int  as 先月売上,
+this_sales::int  as 今月売上,
+(gc).x as lon,
+(gc).y as lat 
+from tokyo_demo;
+```
+
+The resulting data that can be seen pgAdmin now can be *Copy* and then *Pasted* into GeoFuse. Do ensure though that the `Copy With Header` is checked when doing the Copy and Paste. 
+
+
+<img width="1158" alt="Screenshot 2024-01-29 at 15 34 32" src="https://github.com/mbasa/pgGeocoder/assets/462884/7062a1ea-8f49-401c-a928-22e35e1f0f8d">
+
+
+Once Copied, the data can be now Pasted into the GeoFuse web application page. Add a Layer Name, and then press Submit to send the data into the GeoFuse server.
+
+
+<img width="1175" alt="Screenshot 2024-01-29 at 15 36 11" src="https://github.com/mbasa/pgGeocoder/assets/462884/70894598-9aba-4ace-a9d2-7bafd601a1e1">
 
