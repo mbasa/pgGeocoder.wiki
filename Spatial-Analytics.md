@@ -46,7 +46,7 @@ this_sales::int  as 今月売上,
 from tokyo_demo;
 ```
 
-The resulting data that can be seen pgAdmin now can be *Copy* and then *Pasted* into GeoFuse. Do ensure though that the `Copy With Header` is checked when doing the Copy and Paste. 
+The resulting data that can be seen pgAdmin now can be *Copy* and then *Pasted* into GeoFuse. Do ensure though that the `Copy With Header` is checked when doing the Copy and Paste in the pgAdmin console option.  
 
 
 <img width="1158" alt="Screenshot 2024-01-29 at 15 34 32" src="https://github.com/mbasa/pgGeocoder/assets/462884/7062a1ea-8f49-401c-a928-22e35e1f0f8d">
@@ -56,4 +56,12 @@ Once Copied, the data can be now Pasted into the GeoFuse web application page. A
 
 
 <img width="1175" alt="Screenshot 2024-01-29 at 15 36 11" src="https://github.com/mbasa/pgGeocoder/assets/462884/70894598-9aba-4ace-a9d2-7bafd601a1e1">
+
+By clicking the the `Display Map` button once the data has been submitted, a new Tab Page will be created showing a map with the 40,578 points that have been created. 
+
+<img width="1175" alt="Screenshot 2024-01-29 at 15 36 46" src="https://github.com/mbasa/pgGeocoder/assets/462884/66b6d7d2-8f41-45cd-8d9d-ad3a1c58d2d6">
+
+The data can now be zoomed into and queried. 
+
+<img width="1175" alt="Screenshot 2024-01-29 at 15 38 42" src="https://github.com/mbasa/pgGeocoder/assets/462884/ea27b73a-f530-454d-929f-40bd48076f1e">
 
