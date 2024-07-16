@@ -38,7 +38,7 @@ select pg_dijkstra_go((select json_agg(graph)::text from
 
 <img width="1306" alt="Screenshot 2024-07-16 at 0 28 20" src="https://github.com/user-attachments/assets/b1f02e69-4b13-408a-90bf-1775f59fdc9a">
 
-### Note
+### Note:
 
 [pgRouting](https://github.com/pgRouting) of course can also be used as the routing engine to get a route between 2 addresses. 
 
