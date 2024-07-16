@@ -1,6 +1,6 @@
 # Welcome to the pgGeocoder wiki!
 
-* [Bulk Address Geocoding](/mbasa/pgGeocoder/wiki/bulk_geocoding)
+* [Bulk Address Geocoding](/mbasa/pgGeocoder/wiki/Bulk-Geocoding)
 
 * [Creating Triggers For the Geocoder](/mbasa/pgGeocoder/wiki/Creating-Triggers-for-the-Geocoder)
 
