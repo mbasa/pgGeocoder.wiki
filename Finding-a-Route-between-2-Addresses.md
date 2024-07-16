@@ -7,6 +7,8 @@ For the example below, the following Kyoto addresses are used:
 * 京都市上京区竹屋町通り松屋町西入ル藁屋町５３５番地
 * 向日市寺戸町七ノ坪30番地ジオ阪急洛西口ノースレジデンス１階  
 
+and the `japan_v` table contains the OSM road network that will be used as the graph to be used to find the shortest path between the above addresses. 
+
 ### SQL Statement:
 
 ```sql
