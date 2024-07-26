@@ -8,6 +8,6 @@
 
 * [Spatial Analytics with pgGeocoder and GeoFuse](https://github.com/mbasa/pgGeocoder/wiki/Spatial-Analytics)
 
-* [Geocoding and Reverse Geocoding from a Different Database](https://github.com/mbasa/pgGeocoder/wiki/Geocoding-from-Different-Database.)
+* [Geocoding and Reverse Geocoding from a Different Database](https://github.com/mbasa/pgGeocoder/wiki/Geocoding-from-Different-Database)
 
 * [pgGeocoder FOSS4G Presentation](/mbasa/pgGeocoder/wiki/pgGeocoder-FOSS4G-Presentation)
