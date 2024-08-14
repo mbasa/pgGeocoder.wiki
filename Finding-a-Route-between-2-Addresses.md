@@ -9,6 +9,18 @@ For the example below, the following Kyoto addresses are used:
 
 and the `japan_v` table contains the OSM road network that will be used as the graph to find the shortest path between the above addresses. 
 
+What the SQL Statement does is: 
+
+1. Geocode the `From` address
+2. Convert the resulting x,y coordinates into a PostGIS Point.
+3. Find the nearest `node` from the road network and assign it as the Source node.
+4. Geocode the `To` address
+5. Convert the resulting x,y coordinates into a PostGIS Point.
+6. Find the nearest `node` from the road network and assign it as the Target node.
+7. Pass the Source and Target nodes, as well as the road network, to the 
+ `pg_dijkstra_go` routing function to find the shortest path. 
+
+
 ### SQL Statement:
 
 ```sql
