@@ -20,9 +20,9 @@ SELECT todofuken,shikuchoson,ooaza,chiban,go,ST_POINT(x,y,4326)
 <img width="1148" alt="Screenshot 2024-08-14 at 15 06 11" src="https://github.com/user-attachments/assets/e2549594-0b5b-4f11-aa87-ed626d9441e9">
 
 
-* Set the SQL view parameters by clicking on the `Guess parameters from SQL` link.
+* Set the SQL view parameters by clicking on the `Guess parameters from SQL` link. The `address` parameter should appear. It is best to set a desired `Validation regular expression`, and for this example  `[^;']+` is set to prevent SQL injection attacks. 
 
-* Set the Attributes list by clicking on the `Refresh` link. 
+* Set the Attributes list by clicking on the `Refresh` link. The fields `todofuken,shikuchoson,ooaza,chiban,go,geom` should appear.
 
 * Once the SQL View parameters have been set, press `Save` which will bring back the New Layer creation page. 
 
@@ -30,14 +30,14 @@ SELECT todofuken,shikuchoson,ooaza,chiban,go,ST_POINT(x,y,4326)
 
 <img width="1148" alt="Screenshot 2024-08-14 at 15 07 22" src="https://github.com/user-attachments/assets/d2a236a0-afd5-4796-a413-429f9a3c026e">
 
-* Once the Bounding Box parameters have been set, the new layer can now be saved and used. 
+* When the Bounding Box parameters have been set, the new layer can now be saved and used. 
 
 ### Usage
 
-Once the layer has been created, it is now possible to dynamically geocode an address and have a map returned in the case of WMS, or have the geocoded address' attributes retured for WFS.  
+Once the layer has been created, it is now possible to dynamically geocode an address and have a map returned in the case of WMS, or have the geocoded address' attributes retured for WFS. This is done by setting a value to the SQL parameter that was previously configured  
 
 
 
 
-### Reverse Geocoder
+## Reverse Geocoder
 
