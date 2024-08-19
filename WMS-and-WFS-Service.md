@@ -36,7 +36,7 @@ SELECT todofuken,shikuchoson,ooaza,chiban,go,ST_POINT(x,y,4326)
 
 Once the layer has been created, it is now possible to dynamically geocode an address and have a map returned in the case of WMS, or have the geocoded address' attributes retured for WFS. This is done by setting a value to the SQL parameter that was previously configured and passing that value into the request URL with the `viewparams` added parameter. 
 
-So to display the point of the Kyoto Address 京都市上京区竹屋町通り松屋町西入ル藁屋町５３５番地, the URL with the `viewparams` parameter will be: 
+So to display the point of the Kyoto Address **京都市上京区竹屋町通り松屋町西入ル藁屋町５３５番地**, the URL with the `viewparams` parameter will be: 
 
 ```url
 http://localhost:8080/geoserver/?....&viewparams=address:京都市上京区竹屋町通り松屋町西入ル藁屋町５３５番地
