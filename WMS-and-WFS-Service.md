@@ -69,7 +69,8 @@ http://localhost:8080/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature
 * Set the SQL Statement to: 
 
 ```sql
-select code,todofuken,shikuchoson,ooaza,chiban,go,ST_POINT(x,y,4326) as geom from reverse_geocoder( %lon%, %lat% )
+select code,todofuken,shikuchoson,ooaza,chiban,go,ST_POINT(x,y,4326) as geom 
+  from reverse_geocoder( %lon%, %lat% )
 ```
 
 <img width="1148" alt="Screenshot 2024-08-14 at 15 57 23" src="https://github.com/user-attachments/assets/7324ba6f-dda5-4279-8eef-53b7e0c0ef3d">
@@ -91,7 +92,7 @@ Usage will be the same as that of the Geocoder, wherein the `lon and lat` values
 http://localhost:8080/geoserver/?....&viewparams=lat:35.016256;lon:135.748032
 ```
 
-* WFS Sample URL with the Geocoder Request
+* WFS Sample URL with the Reverse Geocoder Request
 
 ```url
 http://localhost:8080/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typenames=geocoder:reverse_geocoder&viewparams=lat:35.016256;lon:135.748032
@@ -99,3 +100,7 @@ http://localhost:8080/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature
 
 <img width="1148" alt="Screenshot 2024-08-14 at 16 25 00" src="https://github.com/user-attachments/assets/6b13a94d-5899-4146-a84d-4b07ba49bda5">
 
+
+## Note
+
+More information on GeoServer's Parametric SQL can be seen in [GeoServer's Documentation](https://docs.geoserver.org/main/en/user/data/database/sqlview.html)
